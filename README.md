@@ -1,5 +1,4 @@
-Hi, I'm 
-# Gladys Yelland 👋
+# Hi, I'm Gladys Yelland 👋
 
 Former Senior Software Engineer at J.P. Morgan | Data Scientist & Applied AI.
 
@@ -7,11 +6,11 @@ Former Senior Software Engineer at J.P. Morgan | Data Scientist & Applied AI.
 [Email](mailto:gladys_yelland@hotmail.co.uk) • [LinkedIn](https://www.linkedin.com/in/gladys-y-5270344/)
 • [Live University of Cambridge Data Science Portfolio](https://GladysyLizYelland.github.io/cambridge-ds-portfolio-)
 
-After an 8-year career break, I returned to tech thru the J.P. Morgan's RE-Entry Program, spending three years as a Senior Software Engineer supporting enterprise data pipelines and applications. I recently completed the University of Cambridge Data Science & Machine Learning Career Accelerator to focus on solving complex business problems with data.
+After an 8-year career break, I returned to tech through J.P. Morgan's Re-Entry Program, spending three years as a Senior Software Engineer supporting enterprise data pipelines and applications. I recently completed the University of Cambridge Data Science & Machine Learning Career Accelerator to focus on solving complex business problems with data.
 
 ### 🚀 Featured Work
 
-• [University of Cambridge Data Science & AI Portfolio](https://GladysyLizYelland.github.io/cambridge-ds-portfolio-) : Applied machine learning and data science capstone work from Cambridge Career Accelerator. Covers End-to-end projects in Anomaly Detection, Natural Language Processing, Supervised Learning, and Forecasting series. 
+• [University of Cambridge Data Science & AI Portfolio](https://GladysyLizYelland.github.io/cambridge-ds-portfolio-) : Applied machine learning and data science capstone work from Cambridge Career Accelerator. Covers end-to-end projects in Anomaly Detection, Natural Language Processing, Supervised Learning, and Forecasting series. 
 
 
 ### 🛠️ Tech Stack & Tools
