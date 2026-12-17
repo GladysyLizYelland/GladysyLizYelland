@@ -13,7 +13,7 @@ UK · [Email](mailto:gladys_yelland@hotmail.co.uk) · [LinkedIn](https://www.lin
 PyTorch, scikit-learn, Keras, Hugging Face, Matplotlib, Seaborn
 
 #### Languages & DevOps:
-Python, SQL, Oracle,  Java, .Net GitHub Actions, pytest
+Python, SQL, Oracle,  Java, .NET, GitHub Actions, pytest
 
 ### Education
 
