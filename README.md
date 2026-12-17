@@ -4,13 +4,14 @@ Former Senior Software Engineer at J.P. Morgan | Data Scientist & Applied AI.
 
 ### 📍 Edinburgh, UK • 
 [Email](mailto:gladys_yelland@hotmail.co.uk) • [LinkedIn](https://www.linkedin.com/in/gladys-y-5270344/)
-• [Live Data Science Portfolio](https://GladysyLizYelland.github.io/cambridge-ds-portfolio-)
+• [Live University of Cambridge Data Science Portfolio](https://GladysyLizYelland.github.io/cambridge-ds-portfolio-)
+
 After three years  supporting enterprise data pipelines and applications as a Senior Software Engineer at J.P. Morgan, I completed the University of Cambridge Data Science & Machine Learning Career Accelerator to focus on solving complex business problems with data.
 
 ### 🚀 Featured Work
 
-• Data Science & AI Portfolio: End-to-end projects, covering Anomaly Detection (ship engine predictive maintenance using Isolation Forest & PCA), Natural Language Processing, Supervised Learning, and Forecasting i.e. 
-- [University of Cambridge Data Science with Machine Learning & AI Career Accelerator Portfolio](https://GladysyLizYelland.github.io/cambridge-ds-portfolio-)
+• [University of Cambridge Data Science & AI Portfolio](https://GladysyLizYelland.github.io/cambridge-ds-portfolio-) : Applied machine learning and data science capstone work from Cambridge Career Accelerator. Covering,also End-to-end projects, of  Anomaly Detection, Natural Language Processing, Supervised Learning, and Forecasting series. 
+
 
 ### 🛠️ Tech Stack & Tools
 
