@@ -3,7 +3,7 @@
 
 UK · [Email](mailto:gladys_yelland@hotmail.co.uk) · [LinkedIn](https://www.linkedin.com/in/gladys-y-5270344/)
 
-### Engineering
+### Applied Data Science and Machine learning
 
 - [University of Cambridge Data Science with Machine Learning & AI Career Accelerator Portfolio](https://github.com/GladysyLizYelland/cambridge-ds-portfolio-)
 
