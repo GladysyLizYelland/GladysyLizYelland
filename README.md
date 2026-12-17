@@ -1,10 +1,10 @@
 Hi, I'm # Gladys Yelland 👋
 
+Former Senior Software Engineer at J.P. Morgan | Data Scientist & Applied AI.
+
 UK · [Email](mailto:gladys_yelland@hotmail.co.uk) · [LinkedIn](https://www.linkedin.com/in/gladys-y-5270344/)
 
-Former Senior Software Engineer at J.P. Morgan
-
-### 📍 Edinburgh, UK • LinkedIn • Live Data Science Portfolio
+### 📍 Edinburgh, UK • [LinkedIn] (https://www.linkedin.com/in/gladys-y-5270344/) • Live Data Science Portfolio
 After three years  supporting enterprise data pipelines and applications as a Senior Software Engineer at J.P. Morgan, I completed the University of Cambridge Data Science & Machine Learning Career Accelerator to focus on solving complex business problems with data.
 
 ### 🚀 Featured Work
