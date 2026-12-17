@@ -15,17 +15,17 @@ After three years  supporting enterprise data pipelines and applications as a Se
 
 ### 🛠️ Tech Stack & Tools
 
-- • ML & Data Science: Python, PyTorch, scikit-learn, Keras, Hugging Face, Pandas, NumPy, Matplotlib, Seaborn
-- • Software Engineering & Data: Java, SQL, Oracle, .NET, Maven, Data Pipelines
-- • Testing & DevOps: pytest, GitHub Actions, Git
+-  ML & Data Science: Python, PyTorch, scikit-learn, Keras, Hugging Face, Pandas, NumPy, Matplotlib, Seaborn
+-  Software Engineering & Data: Java, SQL, Oracle, .NET, Maven, Data Pipelines
+-  Testing & DevOps: pytest, GitHub Actions, Git
 
 ### 🎓 Education & Certifications
 
-• Postgraduate Level 7, Data Science & Machine Learning Career Accelerator — University of Cambridge (PACE)
-• MSc in Computing — University of Staffordshire
-• MSc in Microelectronic Systems & Telecommunication — University of Liverpool
-• BEng (Hons) in Communications & Electronics — University of Liverpool
-• Supervised Machine Learning: Regression and Classification — DeepLearning.AI
+- Postgraduate Level 7, Data Science & Machine Learning Career Accelerator — University of Cambridge (PACE)
+- MSc in Computing — University of Staffordshire
+- MSc in Microelectronic Systems & Telecommunication — University of Liverpool
+- BEng (Hons) in Communications & Electronics — University of Liverpool
+- Supervised Machine Learning: Regression and Classification — DeepLearning.AI
 
 ### What I'm Looking For
 Open to Data Scientist, or Applied AI Software Engineer roles in Edinburgh/Hybrid/Remote
