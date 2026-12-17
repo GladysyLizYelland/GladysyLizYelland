@@ -5,7 +5,7 @@ UK · [Email](mailto:gladys_yelland@hotmail.co.uk) · [LinkedIn](https://www.lin
 
 ### Engineering
 
-[University of Cambridge Data Science with Machine Learning & AI Career Accelerator Portfolio]
+[University of Cambridge Data Science with Machine Learning & AI Career Accelerator Portfolio](https://github.com/GladysyLizYelland/cambridge-ds-portfolio-)
 
 ### Tools
 
