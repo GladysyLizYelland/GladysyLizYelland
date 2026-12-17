@@ -5,7 +5,7 @@ UK · [Email](mailto:gladys_yelland@hotmail.co.uk) · [LinkedIn](https://www.lin
 Former Senior Software Engineer at J.P. Morgan
 
 ### 📍 Edinburgh, UK • LinkedIn • Live Data Science Portfolio
-After nearly three years  supporting enterprise data pipelines and applications as a Senior Software Engineer at J.P. Morgan, I completed the University of Cambridge Data Science & Machine Learning Career Accelerator to focus on solving complex business problems with data.
+After three years  supporting enterprise data pipelines and applications as a Senior Software Engineer at J.P. Morgan, I completed the University of Cambridge Data Science & Machine Learning Career Accelerator to focus on solving complex business problems with data.
 
 ### 🚀 Featured Work
 
