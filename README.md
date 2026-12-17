@@ -9,7 +9,10 @@ UK · [Email](mailto:gladys_yelland@hotmail.co.uk) · [LinkedIn](https://www.lin
 
 ### Tools
 
-PyTorch, scikit-learn, Keras, Hugging Face, Matplit, Seaborn
+#### ML & Data 
+PyTorch, scikit-learn, Keras, Hugging Face, Matplotlib, Seaborn
+
+#### Languages & DevOps:
 Python, SQL, Oracle,  Java, .Net GitHub Actions, pytest
 
 ### Education
@@ -17,4 +20,4 @@ Python, SQL, Oracle,  Java, .Net GitHub Actions, pytest
 - Data Science with Machine Learning & AI Career Accelerator, University of Cambridge PACE *(in progress)
 - Master's in Computer Science (Conversion Course), Stafford University
 - Master's in Microelectronic Systems and Telecommunication, Liverpool University
-  BEng (Hons) in Communications and electronics, Liverpool University
+- BEng (Hons) in Communications and electronics, Liverpool University
