@@ -27,5 +27,5 @@ After an 8-year career break, I returned to tech through J.P. Morgan's Re-Entry 
 - BEng (Hons) in Communications & Electronics — University of Liverpool
 - Supervised Machine Learning: Regression and Classification — DeepLearning.AI
 
-### What I'm Looking For
+###  :mag: What I'm Looking For
 Open to Data Scientist, or Applied AI Software Engineer roles in Edinburgh/Hybrid/Remote
