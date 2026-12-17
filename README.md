@@ -1,26 +1,30 @@
-# Gladys Yelland
-
+Hi, I'm # Gladys Yelland 👋
 
 UK · [Email](mailto:gladys_yelland@hotmail.co.uk) · [LinkedIn](https://www.linkedin.com/in/gladys-y-5270344/)
 
-### What I'm Looking For
-Open to Data Scientist, or Applied AI Software Engineer roles in Edinburgh/Hybrid/Remote
+Former Senior Software Engineer at J.P. Morgan
 
-### Applied Data Science and Machine learning
+### 📍 Edinburgh, UK • LinkedIn • Live Data Science Portfolio
+After nearly three years  supporting enterprise data pipelines and applications as a Senior Software Engineer at J.P. Morgan, I completed the University of Cambridge Data Science & Machine Learning Career Accelerator to focus on solving complex business problems with data.
 
+### 🚀 Featured Work
+
+• Data Science & AI Portfolio: End-to-end projects, covering Anomaly Detection (ship engine predictive maintenance using Isolation Forest & PCA), Natural Language Processing, Supervised Learning, and Forecasting i.e. 
 - [University of Cambridge Data Science with Machine Learning & AI Career Accelerator Portfolio](https://GladysyLizYelland.github.io/cambridge-ds-portfolio-)
 
-### Tools
+### 🛠️ Tech Stack & Tools
 
-#### ML & Data:
-PyTorch, scikit-learn, Keras, Hugging Face, Matplotlib, Seaborn
+• ML & Data Science: Python, PyTorch, scikit-learn, Keras, Hugging Face, Pandas, NumPy, Matplotlib, Seaborn
+• Software Engineering & Data: Java, SQL, Oracle, .NET, Maven, Data Pipelines
+• Testing & DevOps: pytest, GitHub Actions, Git
 
-#### Languages & DevOps:
-Python, SQL, Oracle,  Java, .NET, GitHub Actions, pytest
+### 🎓 Education & Certifications
 
-### Education
+• Postgraduate Level 7, Data Science & Machine Learning Career Accelerator — University of Cambridge (PACE)
+• MSc in Computing — University of Staffordshire
+• MSc in Microelectronic Systems & Telecommunication — University of Liverpool
+• BEng (Hons) in Communications & Electronics — University of Liverpool
+• Supervised Machine Learning: Regression and Classification — DeepLearning.AI
 
-- Data Science with Machine Learning & AI Career Accelerator, University of Cambridge PACE *(in progress)
-- Master's in Computer Science (Conversion Course), Stafford University
-- Master's in Microelectronic Systems and Telecommunication, Liverpool University
-- BEng (Hons) in Communications and electronics, Liverpool University
+### What I'm Looking For
+Open to Data Scientist, or Applied AI Software Engineer roles in Edinburgh/Hybrid/Remote
