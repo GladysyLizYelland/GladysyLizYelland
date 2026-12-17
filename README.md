@@ -1,7 +1,7 @@
 # Gladys Yelland
 
 
-UK · [Email](mailto:gladys_yelland@hotmail.co.uk) · [LinkedIn](https://gladysylizyelland.github.io/cambridge-ds-portfolio-/)
+UK · [Email](mailto:gladys_yelland@hotmail.co.uk) · [LinkedIn](https://gladysylizyelland.github.io)
 
 ### Applied Data Science and Machine learning
 
