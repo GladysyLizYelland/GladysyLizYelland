@@ -7,7 +7,7 @@ Former Senior Software Engineer at J.P. Morgan | Data Scientist & Applied AI.
 [Email](mailto:gladys_yelland@hotmail.co.uk) • [LinkedIn](https://www.linkedin.com/in/gladys-y-5270344/)
 • [Live University of Cambridge Data Science Portfolio](https://GladysyLizYelland.github.io/cambridge-ds-portfolio-)
 
-After three years  supporting enterprise data pipelines and applications as a Senior Software Engineer at J.P. Morgan, I completed the University of Cambridge Data Science & Machine Learning Career Accelerator to focus on solving complex business problems with data.
+After an 8-year career break, I returned to tech thru the J.P. Morgan's RE-Entry Program, spending three years as a Senior Software Engineer supporting enterprise data pipelines and applications. I recently completed the University of Cambridge Data Science & Machine Learning Career Accelerator to focus on solving complex business problems with data.
 
 ### 🚀 Featured Work
 
