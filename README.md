@@ -10,7 +10,7 @@ After an 8-year career break, I returned to tech through J.P. Morgan's Re-Entry 
 
 ### 🚀 Featured Work
 
-• [University of Cambridge Data Science & AI Portfolio](https://GladysyLizYelland.github.io/cambridge-ds-portfolio-) : Applied machine learning and data science capstone work from Cambridge Career Accelerator. Covers end-to-end projects in Anomaly Detection, Natural Language Processing, Supervised Learning, and Forecasting series. 
+• [University of Cambridge Data Science & AI Portfolio](https://GladysyLizYelland.github.io/cambridge-ds-portfolio-) : Applied machine learning and data science work from Cambridge Career Accelerator. Covers end-to-end projects in Anomaly Detection, Natural Language Processing, Supervised Learning, and Forecasting series. 
 
 
 ### 🛠️ Tech Stack & Tools
