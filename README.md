@@ -9,7 +9,7 @@ UK · [Email](mailto:gladys_yelland@hotmail.co.uk) · [LinkedIn](https://www.lin
 
 ### Tools
 
-#### ML & Data 
+#### ML & Data:
 PyTorch, scikit-learn, Keras, Hugging Face, Matplotlib, Seaborn
 
 #### Languages & DevOps:
