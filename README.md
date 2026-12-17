@@ -1,16 +1,20 @@
-## Hi there 👋
+##Gladys Yelland
 
-<!--
-**GladysyLizYelland/GladysyLizYelland** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+UK · Email · LinkedIn
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#Engineering
+
+University of Cambridge Data Science with Machine Learning & AI Career Accelerator Portfolio
+
+#Tools
+
+PyTorch, scikit-learn, Keras, Hugging Face, Matplit, Seaborn
+Python, SQL, Oracle,  Java, .Net GitHub Actions, pytest
+
+#Education
+
+Data Science with Machine Learning & AI Career Accelerator, University of Cambridge PACE (in progress)
+Master's in Computer Science (Conversion Course), Stafford University
+Master's in Microelectronic Systems and Telecommunication, Liverpool University
+Beng (hons) in Communications and electronics, Liverpool University
