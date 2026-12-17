@@ -15,9 +15,9 @@ After three years  supporting enterprise data pipelines and applications as a Se
 
 ### 🛠️ Tech Stack & Tools
 
-• ML & Data Science: Python, PyTorch, scikit-learn, Keras, Hugging Face, Pandas, NumPy, Matplotlib, Seaborn
-• Software Engineering & Data: Java, SQL, Oracle, .NET, Maven, Data Pipelines
-• Testing & DevOps: pytest, GitHub Actions, Git
+- • ML & Data Science: Python, PyTorch, scikit-learn, Keras, Hugging Face, Pandas, NumPy, Matplotlib, Seaborn
+- • Software Engineering & Data: Java, SQL, Oracle, .NET, Maven, Data Pipelines
+- • Testing & DevOps: pytest, GitHub Actions, Git
 
 ### 🎓 Education & Certifications
 
