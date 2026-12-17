@@ -1,18 +1,18 @@
-##Gladys Yelland
+# Gladys Yelland
 
 
-UK · Email · LinkedIn
+UK · [Email](mailto:gladys_yelland@hotmail.co.uk) · [LinkedIn](https://www.linkedin.com/in/gladys-y-5270344/)
 
-#Engineering
+### Engineering
 
-University of Cambridge Data Science with Machine Learning & AI Career Accelerator Portfolio
+[University of Cambridge Data Science with Machine Learning & AI Career Accelerator Portfolio]
 
-#Tools
+### Tools
 
 PyTorch, scikit-learn, Keras, Hugging Face, Matplit, Seaborn
 Python, SQL, Oracle,  Java, .Net GitHub Actions, pytest
 
-#Education
+### Education
 
 Data Science with Machine Learning & AI Career Accelerator, University of Cambridge PACE (in progress)
 Master's in Computer Science (Conversion Course), Stafford University
