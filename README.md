@@ -28,4 +28,11 @@ After an 8-year career break, I returned to tech through J.P. Morgan's Re-Entry 
 - Supervised Machine Learning: Regression and Classification — DeepLearning.AI
 
 ###  :mag: What I'm Looking For
-Open to Data Scientist, or Applied AI Software Engineer roles in Edinburgh/Hybrid/Remote
+Open to Data Scientist or Applied AI Software Engineer roles in Edinburgh/Hybrid/Remote
+
+### Outside Work : Street Photography
+-  2022 Winner, people's choice British photography award (Street)
+-  2022 Finalist, PSPI festival
+-  2022 Finalist, indiaPhotoFest
+-  2nd place, StreetBadass Street Photography Festival London
+-  Exhibited in Italy PhotoLab Exhibition
