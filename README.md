@@ -36,3 +36,6 @@ Open to Data Scientist or Applied AI Software Engineer roles in Edinburgh/Hybrid
 -  2022 Finalist, indiaPhotoFest
 -  2nd place, StreetBadass Street Photography Festival London
 -  Exhibited in Italy PhotoLab Exhibition
+
+### Reading
+- Now: Practical AI Security by Harriet Farlow
